@@ -126,7 +126,7 @@ export default function Page() {
               me@birrii.dev<PixelArrow />
             </a>
             <ul className="social-links">
-              <li><a href="https://github.com/callmebirri">GitHub<PixelArrow /></a></li>
+              <li><a href="https://github.com/birrii">GitHub<PixelArrow /></a></li>
               <li><a href="https://discord.com/users/1262316486673043472">Discord<PixelArrow /></a></li>
             </ul>
           </address>

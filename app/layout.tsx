@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   title,
   description,
   keywords: ['birri', 'Bui Doan Quang Huy', 'software engineer', 'portfolio', 'Vietnam', 'Minecraft plugins', 'developer'],
-  authors: [{ name: 'Bui Doan Quang Huy', url: 'https://github.com/callmebirri' }],
+  authors: [{ name: 'Bui Doan Quang Huy', url: 'https://github.com/birrii' }],
   creator: 'Bui Doan Quang Huy',
   openGraph: {
     title,
