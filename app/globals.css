@@ -168,11 +168,9 @@ section,
 .intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  align-content: center;
   align-items: center;
   column-gap: 20px;
   row-gap: 12px;
-  min-height: max(488px, calc(100svh - 154px));
   padding-block: 40px 56px;
 }
 
@@ -550,7 +548,6 @@ h2 {
 
 @media (max-width: 900px) {
   .intro {
-    min-height: 0;
     padding-block: 44px;
   }
 
